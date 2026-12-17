@@ -1,0 +1,117 @@
+/* classes */ 
+.header {
+  border: none; /* 1px solid #e7e7e7; */
+  background-color: #337799;
+  text-align: center;
+  font-family: times new Roman;
+  padding: 1px;
+  background-size:10% 10%;
+  background-image: url("../images/banner.gif");
+  background-size:10% 10%;
+  background-position: bottom;
+  background-size: auto;
+  background-repeat: no-repeat;
+  }
+  
+head {
+  font-family: helvetica;
+  font-size: 50px;
+  color: #99CCFF;
+  text-align: center;
+  text-shadow: 2px 2px #000000;
+
+  border: none; 
+  background-color: #337799;
+  padding: 1px;
+  background-size:10% 10%;
+  background-image: url("../images/banner.gif");
+  background-size:50% 50%;
+  background-position: bottom;
+  background-size: auto;
+  background-repeat: no-repeat;
+
+}
+
+/* corps principal de la page */ 
+body {
+  font-family: helvetica;
+  background-color: #000000;
+  }
+
+/* titre principal */
+h1 {
+  font-family: Times New Roman;
+  font-size: 60px;
+  color: #f8b6fa;
+  text-align: center;
+  text-shadow: 2px 2px #000000;
+  }
+
+/* titre très important */
+h2 {
+  font-family: helvetica;
+  font-size: 24px;
+  color: #FFFFFF;
+  }
+
+/* titre important */
+h3 {
+  font-family: helvetica;
+  font-size: 14px;
+  color: #999;
+  }
+
+/* paragraphe */
+p {
+  font-family: helvetica;
+  font-size: 18px;
+  color: #ffffff;
+  text-align: left;
+  }
+
+/* ********* List du menu */
+ul {
+  list-style-type: none; /* pas de bullet */
+  margin: 0; 
+  padding: 0;
+  overflow: hidden;
+  background-color: #333333;
+  font-family: helvetica;
+  top: 0;
+  }
+
+
+/* apparence des Listes et menus */
+li a {
+  display: inline-block;
+  float: left;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none; /* supprime le souligné par defaut des hypertext */
+}
+
+/* Change the link color to #111 (black) on hover */
+li a:hover {
+  background-color: #99CCFF;
+}
+.active {
+  background-color: #04AA6D;
+}
+
+/* Change the link color des tableaux to  on hover */
+TD :hover {
+  background-color: #99CCFF;
+}
+.active {
+  background-color: #04AA6D;
+}
+
+footer {
+  border: none;
+  background-color:;
+  font-family: Impact;
+  color: #ffffff;
+  text-align: center;
+
+}
